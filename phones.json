@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "brand": "Apple",
+    "price": 120000,
+    "specs": {
+      "ram": "8GB",
+      "storage": "128GB",
+      "camera": "48MP + 12MP + 12MP",
+      "battery": "3274 mAh"
+    },
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Galaxy S24 Ultra",
+    "brand": "Samsung",
+    "price": 135000,
+    "specs": {
+      "ram": "12GB",
+      "storage": "256GB",
+      "camera": "200MP + 50MP + 12MP + 10MP",
+      "battery": "5000 mAh"
+    },
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Redmi Note 13 Pro",
+    "brand": "Xiaomi",
+    "price": 35000,
+    "specs": {
+      "ram": "8GB",
+      "storage": "256GB",
+      "camera": "200MP + 8MP + 2MP",
+      "battery": "5100 mAh"
+    },
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Nord CE 4",
+    "brand": "OnePlus",
+    "price": 40000,
+    "specs": {
+      "ram": "8GB",
+      "storage": "128GB",
+      "camera": "50MP + 8MP",
+      "battery": "5500 mAh"
+    },
+    "inStock": false
+  },
+  {
+    "id": 5,
+    "name": "Pixel 8 Pro",
+    "brand": "Google",
+    "price": 95000,
+    "specs": {
+      "ram": "12GB",
+      "storage": "128GB",
+      "camera": "50MP + 48MP + 48MP",
+      "battery": "5050 mAh"
+    },
+    "inStock": true
+  }
+]
