@@ -2,6 +2,7 @@
   {
     "id": 1,
     "name": "iPhone 15 Pro",
+    "image": "https://images.pexels.com/photos/30277522/pexels-photo-30277522.jpeg?_gl=1*k12061*_ga*MjExOTM4MTI4NC4xNzgyMDYxOTYy*_ga_8JE65Q40S6*czE3ODIwNjE5NjIkbzEkZzEkdDE3ODIwNjE5ODEkajQxJGwwJGgw",
     "brand": "Apple",
     "price": 120000,
     "specs": {
@@ -15,6 +16,7 @@
   {
     "id": 2,
     "name": "Galaxy S24 Ultra",
+    "image": "https://gemini.google.com/app/da4a0721d2207218",
     "brand": "Samsung",
     "price": 135000,
     "specs": {
@@ -28,6 +30,7 @@
   {
     "id": 3,
     "name": "Redmi Note 13 Pro",
+    "image": "https://gemini.google.com/app/da4a0721d2207218",
     "brand": "Xiaomi",
     "price": 35000,
     "specs": {
@@ -41,6 +44,7 @@
   {
     "id": 4,
     "name": "Nord CE 4",
+    "image": "https://gemini.google.com/app/da4a0721d2207218",
     "brand": "OnePlus",
     "price": 40000,
     "specs": {
@@ -54,6 +58,7 @@
   {
     "id": 5,
     "name": "Pixel 8 Pro",
+    "image": "https://gemini.google.com/app/da4a0721d2207218",
     "brand": "Google",
     "price": 95000,
     "specs": {
